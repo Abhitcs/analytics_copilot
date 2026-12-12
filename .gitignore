@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Secrets
+.env
+
+# Data (recreated by scripts/, never committed)
+data/
+
+# Jupyter
+.ipynb_checkpoints/
