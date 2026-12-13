@@ -61,7 +61,7 @@
 ### Analytics Copilot
 | # | Date | What I built | Next step |
 |---|------|--------------|-----------|
-| 01 | 2026-12-12 | Stage 0 closed; Stage 1 decisions (GA4, DuckDB, repo layout); repo skeleton, gitignore, notes carried over | Dependencies, then rebuild `config.py` |
+| 01 | 2026-12-12 | Stage 0 closed; Stage 1 decisions (GA4, DuckDB, repo layout); repo skeleton, gitignore, notes carried over; found PyPI downloads blocked on work laptop (IT policy), moving to GitHub Codespaces | Set up Codespace + secrets, then `uv add` dependencies, then rebuild `config.py` |
 
 ### v1_llm_engineering (archived)
 Sessions 01–05 (setup, scraping, modular refactor, summarizer, v2 digest chain)
