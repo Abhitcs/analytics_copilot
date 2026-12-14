@@ -62,6 +62,7 @@
 | # | Date | What I built | Next step |
 |---|------|--------------|-----------|
 | 01 | 2026-12-12 | Stage 0 closed; Stage 1 decisions (GA4, DuckDB, repo layout); repo skeleton, gitignore, notes carried over; found PyPI downloads blocked on work laptop (IT policy), moving to GitHub Codespaces | Set up Codespace + secrets, then `uv add` dependencies, then rebuild `config.py` |
+| 02 | 2026-12-13 | Codespace set up (secrets, uv, Python 3.12); dependencies added; config.py design decided (no Ollama, frozen dataclass, fail at first use, model choice lives in policy not config) | Concept: dataclasses → build `config.py` (key + base_url only) |
 
 ### v1_llm_engineering (archived)
 Sessions 01–05 (setup, scraping, modular refactor, summarizer, v2 digest chain)
