@@ -27,3 +27,19 @@ so the same command works.
 - A new codespace needs uv installed again:
   `curl -LsSf https://astral.sh/uv/install.sh | sh`
 - A stray `poetry.lock` may appear in a new codespace. Delete it, since I use uv.
+
+## Commands I use here
+
+| Command | What it does |
+|---|---|
+| `ls docs` | List the files in a folder |
+| `mkdir -p docs` | Create a folder (no error if it exists) |
+| `code path/file.md` | Open a file in the editor, or start a new one |
+| `cat file` | Print a file in the terminal |
+| `rm file` | Delete a file (no recycle bin, so check the name) |
+| `grep -c "text" file` | Count the lines containing some text |
+| `wc -l file` | Count lines, a quick check that a file saved |
+| `uv add package` | Add a package the app needs |
+| `uv add --dev package` | Add a tool only I need while building |
+| `uv run python file.py` | Run Python inside this project's environment |
+| `printenv \| grep -c _API_KEY` | Count my API keys without showing them |
