@@ -41,6 +41,7 @@
 - [Web Technology Fundamentals](concepts/web-technology-fundamentals.md) — HTTP, headers, status codes, bot detection
 - [Git & GitHub Workflow](concepts/git-workflow.md) — version control, branches, daily commands
 - [Jupyter Notebooks Survival Guide](concepts/jupyter-notebooks.md) — kernel, cells, shortcuts, debugging
+- [Cloud Development Environments](concepts/cloud-dev-environments.md) — GitHub Codespaces: why, daily routine, secrets
 
 
 ### LLM Engineering
